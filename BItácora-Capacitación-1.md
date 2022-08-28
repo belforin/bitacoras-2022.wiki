@@ -13,5 +13,5 @@ con la constante ayuda de parte del equipo docente.
 Algunos de los materiales del kit faltaban o no eran el adecuado, el atornillador no era la medida adecuada, faltaban pernos y tuercas lo que resultó
 en demora innecesaria al momento de armado.
 ## Aprendizaje
-Además de arma el robot, nos conocimos un poco más como grupo.
-Recordamos hacía que lado es el torque positivo.
+Además de armar el robot, nos conocimos un poco más como grupo.
+Recordamos hacia que lado es el torque positivo.
